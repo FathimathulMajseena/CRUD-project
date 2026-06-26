@@ -10,8 +10,7 @@ import DataTable from './components/DataTable'
 import EditForm from './components/EditForm'
 
 function App() {
-  const [count, setCount] = useState(0)
-
+  
   return (
     <>
      <TopBar></TopBar>
